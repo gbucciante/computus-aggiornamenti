@@ -1,0 +1,16 @@
+{
+  "app": "computus-nativo",
+  "versione": "9.3.0",
+  "data": "2026-12-19",
+  "note": "Smart card e chiavette USB per la firma, pacchetto di gara per SinTel, START, EmPULIA, Net4market, TuttoGare e MePA, registro con le firme, avanzamento dei SAL, prezzari XML, aperture IFC, copie datate",
+  "windows": {
+    "url": "Installa-Computus-9.3.0.exe",
+    "sha256": "efa4bbc3a36b93751960804e9689378e37f65ab5740a1dd080dd64b68b86286c",
+    "tipo": "setup"
+  },
+  "linux": {
+    "url": "computus-nativo",
+    "sha256": "013c758e157c9a94f82e458046d87eba67b5c92dc991368810adb238becc1323",
+    "tipo": "exe"
+  }
+}
