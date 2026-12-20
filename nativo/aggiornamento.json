@@ -1,16 +1,16 @@
 {
   "app": "computus-nativo",
-  "versione": "9.4.0",
+  "versione": "9.5.0",
   "data": "2026-12-20",
-  "note": "Quadro comparativo di perizia completo, stima dei costi della sicurezza (PSC), verifica di congruità della manodopera, SAL previsti e reali per lavorazione, progetto della perizia in PriMus (.xpwe)",
+  "note": "Elenco prezzi per la gara con la manodopera, lavori a corpo e a misura, revisione dei prezzi con gli indici ISTAT (Allegato II.2-bis), fotografie nel giornale dei lavori, confronto fra prezzari, dati per ANAC e BDAP",
   "windows": {
-    "url": "Installa-Computus-9.4.0.exe",
-    "sha256": "60e0fa53256fe99645caaa12ebd4e7067f31f6c04dbbd5e6417cb2ece1494d2d",
+    "url": "Installa-Computus-9.5.0.exe",
+    "sha256": "516aca33dc3c15386d48edb9522edf62e8979fa41ba958b6ea57a500fd99aced",
     "tipo": "setup"
   },
   "linux": {
     "url": "computus-nativo",
-    "sha256": "c1a3624293764f77820973e6af83d6f9fc72cff2030cfe7057f8c0c2519b6104",
+    "sha256": "89e01b082f0348ba9229878e1b92c7eb0e94d015e30779276e7df30e73ca8ba7",
     "tipo": "exe"
   }
 }
