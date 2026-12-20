@@ -1,16 +1,16 @@
 {
   "app": "computus-nativo",
-  "versione": "9.3.0",
-  "data": "2026-12-19",
-  "note": "Smart card e chiavette USB per la firma, pacchetto di gara per SinTel, START, EmPULIA, Net4market, TuttoGare e MePA, registro con le firme, avanzamento dei SAL, prezzari XML, aperture IFC, copie datate",
+  "versione": "9.4.0",
+  "data": "2026-12-20",
+  "note": "Quadro comparativo di perizia completo, stima dei costi della sicurezza (PSC), verifica di congruità della manodopera, SAL previsti e reali per lavorazione, progetto della perizia in PriMus (.xpwe)",
   "windows": {
-    "url": "Installa-Computus-9.3.0.exe",
-    "sha256": "efa4bbc3a36b93751960804e9689378e37f65ab5740a1dd080dd64b68b86286c",
+    "url": "Installa-Computus-9.4.0.exe",
+    "sha256": "60e0fa53256fe99645caaa12ebd4e7067f31f6c04dbbd5e6417cb2ece1494d2d",
     "tipo": "setup"
   },
   "linux": {
     "url": "computus-nativo",
-    "sha256": "013c758e157c9a94f82e458046d87eba67b5c92dc991368810adb238becc1323",
+    "sha256": "c1a3624293764f77820973e6af83d6f9fc72cff2030cfe7057f8c0c2519b6104",
     "tipo": "exe"
   }
 }
