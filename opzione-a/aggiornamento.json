@@ -1,16 +1,16 @@
 {
   "app": "computus-opzione-a",
-  "versione": "9.5.0",
+  "versione": "9.6.0",
   "data": "2026-12-20",
-  "note": "Elenco prezzi per la gara con la manodopera, lavori a corpo e a misura, revisione dei prezzi con gli indici ISTAT (Allegato II.2-bis), fotografie nel giornale dei lavori, confronto fra prezzari, dati per ANAC e BDAP",
+  "note": "Varianti con le soglie dell'art. 120 e relazione di variante, verbali con proroghe e penali, CRE e collaudo precompilati, registro delle riserve, subappalti con i limiti, firma multipla, protocollo e PEC, storico delle versioni, piano di manutenzione, capitolato, CAM, incentivi art. 45, nuova interfaccia con il menu a nastro",
   "windows": {
     "url": "Computus.exe",
-    "sha256": "ba7914c1ccc720277fbef38f15c3c5835627afeb2c71a060086bd01e2fa51a41",
+    "sha256": "f859c994500db6ce46fb3ce1c984a9e01b585c09cc65317de2605f0aa8547aa6",
     "tipo": "exe"
   },
   "linux": {
     "url": "computus",
-    "sha256": "3e38206a11eb09d3073c74ebfcdd53a6e525662b3175418f3dec7b26eeb7f359",
+    "sha256": "c49f02513732065a3751618b65fd9a7df744c86089f8e02a23b1fea5fe0d8a64",
     "tipo": "exe"
   }
 }
