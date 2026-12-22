@@ -8,4 +8,4 @@ con la versione, le note e, per ogni file, l'impronta SHA-256 che il programma c
 | `nativo/` | Computus nativo (installatore per Windows, eseguibile per Linux) |
 | `opzione-a/` | Computus Desktop, opzione A (eseguibile per Windows e Linux) |
 
-Versione attuale: 9.4 (20 dicembre 2026).
+Versione attuale: 9.8 (22 dicembre 2026).

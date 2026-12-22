@@ -1,16 +1,16 @@
 {
   "app": "computus-nativo",
-  "versione": "9.6.0",
-  "data": "2026-12-20",
-  "note": "Varianti con le soglie dell'art. 120 e relazione di variante, verbali con proroghe e penali, CRE e collaudo precompilati, registro delle riserve, subappalti con i limiti, firma multipla, protocollo e PEC, storico delle versioni, piano di manutenzione, capitolato, CAM, incentivi art. 45, nuova interfaccia con il menu a nastro",
+  "versione": "9.8.0",
+  "data": "2026-12-22",
+  "note": "Perizia di assestamento con riutilizzo del ribasso e degli imprevisti, viste del computo a tendina. Quantità della perizia dal libretto, cronoprogramma finanziario, scadenzario di tutti i lavori, parcelle professionali, confronto delle offerte di gara, misure dal cantiere, controllo del computo, meteo automatico nel giornale, POS delle imprese",
   "windows": {
-    "url": "Installa-Computus-9.6.0.exe",
-    "sha256": "71eb343427d7c09c561edaa4008f29473cdd38dc80a3a3c91121df4acbba46ed",
+    "url": "Installa-Computus-9.8.0.exe",
+    "sha256": "756e23442698f16f2be823f0e1e94514c3a248dd64b81ccef39875e65999ac70",
     "tipo": "setup"
   },
   "linux": {
     "url": "computus-nativo",
-    "sha256": "a8faf6fd74972b3b3f025366f2da7365cee1fad839333973972257c0e858fe0e",
+    "sha256": "9a803b2a24a186c38024e77279fc437f0d7b4b1889d353fdfbe25434016b6ee1",
     "tipo": "exe"
   }
 }
