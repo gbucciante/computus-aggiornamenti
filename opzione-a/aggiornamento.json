@@ -1,16 +1,16 @@
 {
   "app": "computus-opzione-a",
-  "versione": "9.8.0",
-  "data": "2026-12-22",
-  "note": "Perizia di assestamento con riutilizzo del ribasso e degli imprevisti, viste del computo a tendina. Quantità della perizia dal libretto, cronoprogramma finanziario, scadenzario di tutti i lavori, parcelle professionali, confronto delle offerte di gara, misure dal cantiere, controllo del computo, meteo automatico nel giornale, POS delle imprese",
+  "versione": "9.8.1",
+  "data": "2026-12-23",
+  "note": "SAL finale: l'ultimo stato di avanzamento si segna come finale, con la dicitura sugli atti contabili e sul certificato di pagamento",
   "windows": {
     "url": "Computus.exe",
-    "sha256": "add14d8cda34fa9aabd7b886cfc26d74c2825465b4b57107452f1d6593f16a7c",
+    "sha256": "50d25007c5ac31018042f47065c24bf3f4ba35102962148bdf8837738a824864",
     "tipo": "exe"
   },
   "linux": {
     "url": "computus",
-    "sha256": "fa73cf306ddbb6cec3f102ed791b32d504578405654ac14087e74a8014763773",
+    "sha256": "318dc284016accd1707a6761e88507e1ff6fbfdce3cc3781fc1dc75db46644c4",
     "tipo": "exe"
   }
 }
