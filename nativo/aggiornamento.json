@@ -1,16 +1,16 @@
 {
   "app": "computus-nativo",
-  "versione": "9.10.0",
+  "versione": "9.11.0",
   "data": "2026-12-30",
-  "note": "Programma per l'impresa per compilare la lista per l'offerta; il confronto offerte legge i file restituiti, controlla le liste e porta i prezzi nel contratto; corretto il ribasso equivalente con voci della sicurezza. Controllo della versione sotto «? Aiuto»",
+  "note": "Gara d'appalto: scelta fra ribasso unico percentuale e offerta a prezzi unitari, seguita dal programma per l'impresa; prezzo unitario indicato con l'unità di misura; note dell'impresa nel confronto delle offerte",
   "windows": {
-    "url": "Installa-Computus-9.10.0.exe",
-    "sha256": "ef7ee2444a326aee3ee314c89e849632cf235d73b65abde9a6000f2b33054734",
+    "url": "Installa-Computus-9.11.0.exe",
+    "sha256": "4cfc6dd8d69df040931b4cd405e2ecd3bfc657d2e44149a811fcb012db0caf6e",
     "tipo": "setup"
   },
   "linux": {
     "url": "computus-nativo",
-    "sha256": "dd0c581324838005be05ec08022cc5080130b9359e934dee57ccc57ee009967c",
+    "sha256": "d7d815f837862f02477a5e91e9a1e13115415b4a283697c0e7fb273d987c4c18",
     "tipo": "exe"
   }
 }

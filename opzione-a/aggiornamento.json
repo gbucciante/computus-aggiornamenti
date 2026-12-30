@@ -1,16 +1,16 @@
 {
   "app": "computus-opzione-a",
-  "versione": "9.10.0",
+  "versione": "9.11.0",
   "data": "2026-12-30",
-  "note": "Programma per l'impresa per compilare la lista per l'offerta; il confronto offerte legge i file restituiti, controlla le liste e porta i prezzi nel contratto; corretto il ribasso equivalente con voci della sicurezza. Controllo della versione sotto «? Aiuto»",
+  "note": "Gara d'appalto: scelta fra ribasso unico percentuale e offerta a prezzi unitari, seguita dal programma per l'impresa; prezzo unitario indicato con l'unità di misura; note dell'impresa nel confronto delle offerte",
   "windows": {
     "url": "Computus.exe",
-    "sha256": "290c6c51d82304cfb04a64120f18492b5a5a04aab71a8b70ef04b9d068647690",
+    "sha256": "f10871190d959a493882286672e0b7736b25e50b38f6b7e868cfd23bd273ace6",
     "tipo": "exe"
   },
   "linux": {
     "url": "computus",
-    "sha256": "e9ddf94f6ba6d023b71fbb31a34b8c21607edbdfb1695e37f93e9e9030d03683",
+    "sha256": "c815cf58a1485042445ea5b8b9cd6600936e3847259f92b4a0c0381d78e64f5f",
     "tipo": "exe"
   }
 }
