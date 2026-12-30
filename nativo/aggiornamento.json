@@ -1,16 +1,16 @@
 {
   "app": "computus-nativo",
-  "versione": "9.9.0",
+  "versione": "9.10.0",
   "data": "2026-12-30",
-  "note": "Colonne delle misure del computo regolabili trascinando i bordi; stampe con larghezza delle colonne, margini e carattere a scelta per ogni elaborato",
+  "note": "Programma per l'impresa per compilare la lista per l'offerta; il confronto offerte legge i file restituiti, controlla le liste e porta i prezzi nel contratto; corretto il ribasso equivalente con voci della sicurezza. Controllo della versione sotto «? Aiuto»",
   "windows": {
-    "url": "Installa-Computus-9.9.0.exe",
-    "sha256": "6740c826bfe2a5af261088f68ee3d74778b4d0f1161c95fad948299eee7c5428",
+    "url": "Installa-Computus-9.10.0.exe",
+    "sha256": "ef7ee2444a326aee3ee314c89e849632cf235d73b65abde9a6000f2b33054734",
     "tipo": "setup"
   },
   "linux": {
     "url": "computus-nativo",
-    "sha256": "73fbcc25307b5eef175d3e379af75160a280bf9eac6d9fb0fee034fd550713d5",
+    "sha256": "dd0c581324838005be05ec08022cc5080130b9359e934dee57ccc57ee009967c",
     "tipo": "exe"
   }
 }
