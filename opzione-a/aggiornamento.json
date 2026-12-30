@@ -1,16 +1,16 @@
 {
   "app": "computus-opzione-a",
-  "versione": "9.11.0",
+  "versione": "9.12.0",
   "data": "2026-12-30",
-  "note": "Gara d'appalto: scelta fra ribasso unico percentuale e offerta a prezzi unitari, seguita dal programma per l'impresa; prezzo unitario indicato con l'unità di misura; note dell'impresa nel confronto delle offerte",
+  "note": "Computo: una o più righe di misura si copiano da una voce e si incollano in un'altra, anche di un altro computo (pulsanti nella riga, «Copia righe», «Incolla righe», Ctrl+C e Ctrl+V)",
   "windows": {
     "url": "Computus.exe",
-    "sha256": "f10871190d959a493882286672e0b7736b25e50b38f6b7e868cfd23bd273ace6",
+    "sha256": "f23599fa47c010a70ee225d0028722dbd72dc4bd77563b43cad7fdf789ea85ca",
     "tipo": "exe"
   },
   "linux": {
     "url": "computus",
-    "sha256": "c815cf58a1485042445ea5b8b9cd6600936e3847259f92b4a0c0381d78e64f5f",
+    "sha256": "2242a974fa964ccdb97f9bfbf05ea15cdeab87e6c6d23cb8b79ed05dc89ed774",
     "tipo": "exe"
   }
 }
