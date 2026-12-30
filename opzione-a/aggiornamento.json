@@ -1,16 +1,16 @@
 {
   "app": "computus-opzione-a",
-  "versione": "9.12.0",
+  "versione": "9.13.0",
   "data": "2026-12-30",
-  "note": "Computo: una o più righe di misura si copiano da una voce e si incollano in un'altra, anche di un altro computo (pulsanti nella riga, «Copia righe», «Incolla righe», Ctrl+C e Ctrl+V)",
+  "note": "Computo: copia e incolla di righe di misura tra voci. Quadro economico di perizia: economie e somme residue sommabili alla voce degli imprevisti",
   "windows": {
     "url": "Computus.exe",
-    "sha256": "f23599fa47c010a70ee225d0028722dbd72dc4bd77563b43cad7fdf789ea85ca",
+    "sha256": "329dddbce4ff97699999e988647a7d3212d4839acac2ee9cb576d727c2f56b52",
     "tipo": "exe"
   },
   "linux": {
     "url": "computus",
-    "sha256": "2242a974fa964ccdb97f9bfbf05ea15cdeab87e6c6d23cb8b79ed05dc89ed774",
+    "sha256": "c7723f471778ee64d74c0f837e2dd1f67c6fd4594417d4a6ea8ccff975c8cee7",
     "tipo": "exe"
   }
 }
