@@ -1,16 +1,16 @@
 {
   "app": "computus-nativo",
-  "versione": "9.8.1",
-  "data": "2026-12-23",
-  "note": "SAL finale: l'ultimo stato di avanzamento si segna come finale, con la dicitura sugli atti contabili e sul certificato di pagamento",
+  "versione": "9.9.0",
+  "data": "2026-12-30",
+  "note": "Colonne delle misure del computo regolabili trascinando i bordi; stampe con larghezza delle colonne, margini e carattere a scelta per ogni elaborato",
   "windows": {
-    "url": "Installa-Computus-9.8.1.exe",
-    "sha256": "b927575fe2f593a88da6344f33875b2c109f1217adab7e6f8804925525958e8e",
+    "url": "Installa-Computus-9.9.0.exe",
+    "sha256": "6740c826bfe2a5af261088f68ee3d74778b4d0f1161c95fad948299eee7c5428",
     "tipo": "setup"
   },
   "linux": {
     "url": "computus-nativo",
-    "sha256": "2345cabfb3b9aa2ca9eae6089f06a3860c5145dbcf85e5dd94142bfe7e795b92",
+    "sha256": "73fbcc25307b5eef175d3e379af75160a280bf9eac6d9fb0fee034fd550713d5",
     "tipo": "exe"
   }
 }
